@@ -12,3 +12,9 @@ I metodi che abbiamo utilizzato con le Servlet sono:
 -DoGet();
 ## 
 ###  DoPost()
+Nel metodo vengono passati come attributi(HttpServletRequest req, HttpServletResponse resp) 
+Gestisce le richieste HTTP di tipo POST, cioè le richieste da inviare ad un Server.
+## 
+### DoGet()
+Nel metodo vengono passati come attributi(HttpServletRequest req, HttpServletResponse resp) 
+Gestisce le richieste HTTP di tipo GET, cioè le richieste delle informazioni ad un Web server.
